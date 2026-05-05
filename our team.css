@@ -1,0 +1,313 @@
+ /* RESET */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* STICKY HEADERS */
+.sticky-wrapper {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* TOP HEADER */
+.top-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background:  darkblue;
+    padding: 10px 20px;
+    color: #fff;
+}
+
+.top-header a {
+    color: #fff;
+    text-decoration: none;
+    margin-right: 15px;
+    font-size: 14px;
+}
+
+.header-center a {
+    margin: 0 10px;
+    font-size: 18px;
+}
+/* Numbers */
+/* HEADER PHONE & WHATSAPP NUMBERS */
+.header-left a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-right: 15px;
+    font-size: 14px;
+    transition: 
+        color 0.3s ease,
+        transform 0.3s ease,
+        text-shadow 0.3s ease;
+}
+
+/* HOVER EFFECT ON NUMBERS */
+.header-left a:hover {
+    color: orangered; 
+    transform: translateY(-1px);
+    text-shadow: 0 2px 6px rgba(11, 28, 45, 0.6);
+}
+.header-left a:hover {
+    text-decoration: underline;
+}
+
+
+/* HEADER SOCIAL MEDIA ICONS */
+.header-center a {
+    color: #ffffff;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+/* DARK BLUE HOVER EFFECT */
+.header-center a:hover {
+    color: orangered;   
+    transform: scale(1.2);
+    
+}
+.header-center a {
+    transition: all 0.3s ease-in-out;
+}
+
+
+/* SEARCH */
+.search-box {
+    position: relative;
+}
+
+.search-box input {
+    padding: 6px 30px 6px 10px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+}
+
+.search-box i {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: darkblue;
+}
+
+/* MAIN HEADER */
+.main-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f5f5f5;
+    padding: 15px 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo img {
+    height: 100px;
+}
+
+.title-area {
+    text-align: left;
+    flex: 1;
+}
+
+/* TITLE FONT */
+.title-area h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin: 0;
+    color: darkblue;
+}
+
+.title-area p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    color: orangered;
+}
+
+
+/* NAV MENU */
+.nav-menu a {
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    color: darkblue;
+}
+
+.nav-menu a:hover {
+    color: orangered;
+}
+
+/* BODY CONTENT */
+.content {
+    padding: 40px 20px;
+}
+
+.spacer {
+    height: 800px;
+}
+
+/* FOOTER WITH DIAGONAL */
+.footer {
+    position: relative;
+    display: flex;
+    height: 120px;
+    overflow: hidden;
+    color: #fff;
+    font-family: Arial, sans-serif;
+}
+
+/* GREEN SIDE */
+.footer-left {
+    width: 50%;
+    background: orangered;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* DARK BLUE SIDE */
+.footer-right {
+    width: 50%;
+    background: darkblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* SOCIAL ICONS */
+.footer-right a {
+    color: #fff;
+    font-size: 22px;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.footer-right a:hover {
+    color: orangered;
+    transform: scale(1.2);
+}
+
+/* WHITE THICK DIAGONAL LINE */
+.footer::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: 50%;
+    width: 100px;          /* THICK LINE */
+    height: 200%;
+    background: #ffffff;
+    transform: translateX(-50%) rotate(15deg);
+    z-index: 2;
+}
+
+/*==== Closing Geader and Footer====*/
+
+.org-tree {
+    width: 100%;
+    max-width: 1000px;
+    margin: 80px auto;
+    text-align: center;
+}
+
+/* Cards */
+.org-card {
+    color: white;
+    display: inline-block;
+    padding: 20px;
+    width: 180px;
+    background: orangered;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px darkblue;
+    transition: 0.3s;
+    position: relative;
+}
+
+.org-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Text */
+.org-name { font-weight: bold; }
+.org-surname { color: white; }
+.org-position { font-size: 13px; color: darkblue; }
+
+/* Tree structure */
+.org-level {
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.org-level.bottom {
+    justify-content: space-between;
+    margin-top: 80px;
+}
+
+/* CONNECTOR LINES */
+.org-level.bottom::before {
+    content: "";
+    position: absolute;
+    top: -40px;
+    left: 10%;
+    width: 80%;
+    height: 2px;
+    background: orangered;
+
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 1s ease;
+}
+
+/* Vertical line from top card */
+.org-top-line {
+    width: 2px;
+    height: 40px;
+    background: darkblue;
+    margin: 0 auto;
+
+    transform: scaleY(0);
+    transform-origin: top;
+    transition: transform 0.8s ease;
+}
+
+/* Small vertical connectors */
+.connector {
+    width: 2px;
+    height: 40px;
+    background: darkblue;
+    margin: 0 auto;
+
+    transform: scaleY(0);
+    transform-origin: top;
+    transition: transform 0.8s ease;
+}
+
+/* Animate */
+.org-tree.animate .org-top-line,
+.org-tree.animate .connector {
+    transform: scaleY(1);
+}
+
+.org-tree.animate .org-level.bottom::before {
+    transform: scaleX(1);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .org-level.bottom {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .org-level.bottom::before {
+        display: none;
+    }
+}
+
